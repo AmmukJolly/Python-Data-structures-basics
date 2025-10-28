@@ -4,4 +4,5 @@ This repository contains beginner-friendly examples of Python’s four main data
 How to Use
 
 Open the notebook in Google Colab or any Jupyter environment.
+
 Run each section to see how Python handles each data type.
